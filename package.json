@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "NEXT_DIST_DIR=.next-dev node node_modules/next/dist/bin/next dev",
-    "build": "node node_modules/next/dist/bin/next build",
+    "build": "node scripts/check-deployment-assets.mjs && node node_modules/next/dist/bin/next build",
+    "check-deployment-assets": "node scripts/check-deployment-assets.mjs",
     "start": "node node_modules/next/dist/bin/next start",
     "lint": "node node_modules/eslint/bin/eslint.js .",
     "typecheck": "node node_modules/typescript/bin/tsc --noEmit"
