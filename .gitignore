@@ -1,4 +1,13 @@
-node_modules
-.next
-out
+node_modules/
+.next/
+.next-dev/
+out/
 .env*
+.audit/evidence/
+.audit/production-server.log
+.qa/
+qa-screenshots/
+legacy/
+
+# Local build and deployment scratch output.
+.vercel/

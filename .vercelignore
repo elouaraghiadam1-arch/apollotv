@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.next-dev/
+.vercel/
+.audit/
+.qa/
+qa-screenshots/
+legacy/
+public/legacy/
+public/**/_next/
+public/**/_vercel/
+public/**/static/immutable/
+.env*
