@@ -1,0 +1,198 @@
+{
+  "generatedAt": "2026-12-06T02:35:08.545Z",
+  "samplePages": 20,
+  "sentencesSampled": 20,
+  "sourcesChecked": 17,
+  "accessibleSources": 17,
+  "sourceStatuses": [
+    {
+      "url": "https://www.apollostreamtv.com/",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/subscription",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/subscription"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/devices",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/devices"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/how-it-works",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/how-it-works"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/faq",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/faq"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/about",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/about"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/contact",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/contact"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/terms",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/terms"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/privacy-policy",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/privacy-policy"
+    },
+    {
+      "url": "https://www.apollostreamtv.com/refund-policy",
+      "status": 200,
+      "finalUrl": "https://www.apollostreamtv.com/refund-policy"
+    },
+    {
+      "url": "https://www.netiptv.eu/",
+      "status": 200,
+      "finalUrl": "https://www.netiptv.eu/"
+    },
+    {
+      "url": "https://www.tivimate.com/",
+      "status": 200,
+      "finalUrl": "https://tivimate.com/"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/10232409",
+      "status": 200,
+      "finalUrl": "https://support.google.com/youtube/answer/10232409"
+    },
+    {
+      "url": "https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices",
+      "status": 200,
+      "finalUrl": "https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices"
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-make-your-plan-to-watch-the-2026-nfl-season",
+      "status": 200,
+      "finalUrl": "https://www.nfl.com/news/nfl-make-your-plan-to-watch-the-2026-nfl-season"
+    },
+    {
+      "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27",
+      "status": 200,
+      "finalUrl": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+    },
+    {
+      "url": "https://collegefootballplayoff.com/sports/2024/5/15/2026-27-schedule",
+      "status": 200,
+      "finalUrl": "https://collegefootballplayoff.com/sports/2024/5/15/2026-27-schedule"
+    }
+  ],
+  "exactSentenceMatches": [],
+  "substantiveSimilarities": [],
+  "commonTechnicalTerms": [
+    "IPTV",
+    "Firestick/Fire TV",
+    "Smart TV",
+    "Wi-Fi",
+    "apps",
+    "devices",
+    "streaming",
+    "HDMI",
+    "4K",
+    "EPG",
+    "DNS",
+    "bandwidth"
+  ],
+  "limitations": [
+    "Exact-sentence sampling is not a plagiarism determination.",
+    "Search engines, paywalled pages, robots restrictions, and unavailable competitors limit coverage.",
+    "Common technical terminology is not treated as copying.",
+    "No universal originality claim is made."
+  ],
+  "samples": [
+    {
+      "route": "/",
+      "sentence": "Apollo Group TV is the streaming service presented on this site. Apollo IPTV and Apollo TV are the search names customers may use when exploring a flexible internet TV setup for compatible devices."
+    },
+    {
+      "route": "/subscription",
+      "sentence": "Compare approved Apollo IPTV subscription prices for 1 to 4 devices, then choose the Apollo TV plan that fits your viewing setup."
+    },
+    {
+      "route": "/devices",
+      "sentence": "Check the platform, app route, and exact model before choosing a subscription for your US streaming setup."
+    },
+    {
+      "route": "/how-it-works",
+      "sentence": "Follow the overall Apollo IPTV setup journey: choose a plan, confirm your device, use the supported application route, and test your stream."
+    },
+    {
+      "route": "/faq",
+      "sentence": "Find practical answers about subscriptions, compatible devices, setup, streaming quality, account questions, and support for US viewers."
+    },
+    {
+      "route": "/about",
+      "sentence": "Learn how this website presents internet television, subscription choices, compatible devices, setup guidance, and customer support for viewers in the United States."
+    },
+    {
+      "route": "/contact",
+      "sentence": "Contact us on WhatsApp to confirm your selected subscription, arrange payment, and ask device, setup, billing, or streaming questions. Customer support is available 24 hours a day, 7 days a week."
+    },
+    {
+      "route": "/terms",
+      "sentence": "This is an original owner-review draft for the Apollo Group TV service presented on this website. It is not a statement that the owner has completed legal review, selected a governing jurisdiction, or approved every commercial rule below."
+    },
+    {
+      "route": "/privacy-policy",
+      "sentence": "This is an original owner-review privacy draft based on the current project code. It describes what is visible in the website implementation and identifies hosting, WhatsApp, retention, and legal-coverage questions that require confirmation before launch."
+    },
+    {
+      "route": "/refund-policy",
+      "sentence": "Refund requests are reviewed individually on a case-by-case basis. This page remains an owner-review draft pending professional legal review and does not create a guaranteed refund promise."
+    },
+    {
+      "route": "/blog/iptv-usa-trends-2027",
+      "sentence": "Compare platform support, update life, network stability, guide usability, and transparent service terms before treating a forecast as a buying recommendation."
+    },
+    {
+      "route": "/blog/best-iptv-players-firestick",
+      "sentence": "Compare installation route, remote navigation, playlist format, guide behavior, favorites, update path, privacy, and support before choosing a player."
+    },
+    {
+      "route": "/blog/nfl-christmas-day-2026",
+      "sentence": "Convert ET to the viewer’s local time, test the supported screen before the first game, and never infer that an IPTV service carries a game without verified distribution rights."
+    },
+    {
+      "route": "/blog/nba-christmas-day-2026",
+      "sentence": "Use the official schedule as the source of truth, build a time-zone plan, and test picture, audio, sign-in, and HDMI switching before noon ET."
+    },
+    {
+      "route": "/blog/college-football-playoff-2026-27",
+      "sentence": "Track the official CFP schedule and the listed network or broadcaster designation for each game instead of assuming one app covers every round."
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-firestick-usa",
+      "sentence": "Prepare the television input, Amazon account, network, app source, login details, remote, and recovery path before entering credentials."
+    },
+    {
+      "route": "/blog/tivimate-vs-iptv-smarters-pro",
+      "sentence": "Compare login formats, EPG handling, navigation, favorites, device support, update route, privacy, and recovery rather than choosing from a feature list alone."
+    },
+    {
+      "route": "/blog/how-to-fix-iptv-buffering",
+      "sentence": "Change one variable at a time, test beside the television, compare another device or authorized stream, and record time, channel, resolution, and network conditions."
+    },
+    {
+      "route": "/blog/iptv-smart-tv-usa",
+      "sentence": "Choose the path that matches the supported app and the household’s remote, audio, picture, update, and troubleshooting needs instead of assuming every smart TV behaves like a Fire TV."
+    },
+    {
+      "route": "/blog/4k-iptv-streaming-usa",
+      "sentence": "Test the complete chain, keep spare network capacity, use a capable HDMI path, distinguish HDR from resolution, and prefer stable HD over a constantly interrupted 4K picture."
+    }
+  ]
+}

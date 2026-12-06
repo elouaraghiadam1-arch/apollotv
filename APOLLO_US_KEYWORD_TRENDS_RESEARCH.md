@@ -1,0 +1,9 @@
+# Apollo US Keyword and Trends Research
+
+Research date: 2026-12-05. The ten topics match US device, troubleshooting, technical, and event-search intent. Primary evidence came from Nielsen The Gauge, Amazon Fire TV documentation, Roku, Samsung US, LG US, Apple, Google TV, YouTube Help, NFL, NBA, and College Football Playoff pages.
+
+Fresh evidence: ten US Bing query pages were sampled, one for each primary topic, on 2026-12-05. Event queries surfaced NFL.com, NBA.com, ESPN, and related sports results; Fire TV and app queries surfaced Amazon, Google Play, TiviMate, and player listings; generic IPTV, buffering, Roku, and 4K queries were noisy and often returned unrelated or non-US results. These results establish query presence and intent, not demand or competitiveness.
+
+Classification: IPTV USA trends is evergreen/emerging but has insufficient evidence for a numeric 2027 trend claim; Firestick setup, player comparison, buffering, smart TV platforms, and 4K are evergreen US device intents; NFL, NBA, and CFP are seasonal event intents backed by official schedule announcements; no article is treated as a verified high-volume topic. No Google Trends index, search volume, competition score, autocomplete list, PAA result, or ranking prediction is asserted because those sources were unavailable or unstable in the research environment. The editorial strategy therefore uses verifiable platform vocabulary and primary schedule facts rather than invented metrics.
+
+Expiration risk: NFL Christmas Day 2026, NBA Christmas Day 2026, and the 2026-27 CFP schedule have high event risk. Their dates and matchups are useful for a launch before the events, but the event-specific value drops sharply after December 25, 2026 and January 25, 2027. Device/setup sections remain useful; after the events, the articles should be updated into recap/archive pages or redirected to evergreen sports setup guidance.

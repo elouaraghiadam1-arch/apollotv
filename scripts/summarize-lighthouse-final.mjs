@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+const dir = '.audit/evidence/lighthouse';
+const files = fs.readdirSync(dir).filter((name) => name.endsWith('.json') && !name.includes('-after-'));
+const afterFiles = fs.readdirSync(dir).filter((name) => name.includes('-after-seq-'));
+const read = (file) => JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+const row = (file) => { const r = read(file); const a = r.audits; const c = r.categories; const resources = (type) => (a['network-requests']?.details?.items || []).filter((item) => item.resourceType === type).reduce((n, item) => n + (item.transferSize || 0), 0); return { file, route: r.requestedUrl.replace('http://127.0.0.1:3000', '') || '/', mode: file.includes('-mobile-') ? 'mobile' : 'desktop', performance: c.performance?.score, accessibility: c.accessibility?.score, bestPractices: c['best-practices']?.score, seo: c.seo?.score, lcp: a['largest-contentful-paint']?.numericValue ?? null, cls: a['cumulative-layout-shift']?.numericValue ?? null, tbt: a['total-blocking-time']?.numericValue ?? null, fcp: a['first-contentful-paint']?.numericValue ?? null, speedIndex: a['speed-index']?.numericValue ?? null, requests: a['network-requests']?.details?.items?.length ?? null, jsBytes: resources('Script'), cssBytes: resources('Stylesheet'), imageBytes: resources('Image'), lighthouseVersion: r.lighthouseVersion, browser: r.environment?.hostUserAgent, seoFailures: Object.values(a).filter((audit) => audit.score === 0).map((audit) => audit.id) }; };
+const median = (values) => { const v = values.filter((x) => x != null).sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)] : null; };
+const aggregate = (items) => Object.fromEntries(['performance', 'accessibility', 'bestPractices', 'seo', 'lcp', 'cls', 'tbt', 'fcp', 'speedIndex', 'requests', 'jsBytes', 'cssBytes', 'imageBytes'].map((field) => [field, median(items.map((x) => x[field]))]));
+const baselineRows = files.map(row); const afterRows = afterFiles.map(row);
+const result = { generatedAt: new Date().toISOString(), lighthouseVersion: baselineRows[0]?.lighthouseVersion, browser: baselineRows[0]?.browser, throttling: 'Lighthouse simulated throttling', baselineRuns: baselineRows.length, baseline: { mobile: aggregate(baselineRows.filter((x) => x.mode === 'mobile')), desktop: aggregate(baselineRows.filter((x) => x.mode === 'desktop')) }, afterOptimization: { homepage: { mobile: aggregate(afterRows.filter((x) => x.mode === 'mobile')), desktop: aggregate(afterRows.filter((x) => x.mode === 'desktop')) } }, seoFailureCounts: Object.fromEntries([...new Set(baselineRows.flatMap((x) => x.seoFailures))].map((id) => [id, baselineRows.filter((x) => x.seoFailures.includes(id)).length])), rows: baselineRows, afterRows };
+fs.writeFileSync('.audit/evidence/lighthouse-final-results.json', JSON.stringify(result, null, 2));
+console.log(JSON.stringify(result, null, 2));

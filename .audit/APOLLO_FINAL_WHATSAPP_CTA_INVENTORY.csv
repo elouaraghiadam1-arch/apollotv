@@ -1,0 +1,40 @@
+source_route,cta_label,location,intent,destination,message,pricing_accuracy,number_status
+/,Subscribe,homepage pricing card 1 month,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 1-month plan for 1 device ($23 USD). How can I pay?",pass,approved
+/,Subscribe,homepage pricing card 3 months,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 3-month plan for 1 device ($37 USD). How can I pay?",pass,approved
+/,Subscribe,homepage pricing card 6 months,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 6-month plan for 1 device ($47 USD). How can I pay?",pass,approved
+/,Subscribe,homepage pricing card 12 months,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 12-month plan for 1 device ($67 USD). How can I pay?",pass,approved
+/,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/about,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/refund-policy,WhatsApp route,refund draft,refund review,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like to request a refund review.",n/a,approved
+/refund-policy,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/devices,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/contact,Contact Support on WhatsApp,hero support CTA,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/contact,Ask About Subscription Plans,plan questions CTA,subscription inquiry,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like help choosing a subscription plan.",n/a,approved
+/contact,Ask About Renewal,plan questions CTA,renewal,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like to renew my subscription.",n/a,approved
+/contact,Ask About Payment Options,billing clarification CTA,payment inquiry,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like information about payment options.",n/a,approved
+/contact,Request Device Setup Assistance,device assistance CTA,device setup,https://wa.me/212753936672,"Hi Apollo IPTV! I need help setting up my device.",n/a,approved
+/contact,Check Device Compatibility,device assistance CTA,compatibility,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like to check if my device is compatible.",n/a,approved
+/contact,Open WhatsApp Support,support FAQ CTA,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/contact,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/how-it-works,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/terms,WhatsApp,support and contact,general contact,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like more information about your service.",n/a,approved
+/terms,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/privacy-policy,WhatsApp route,changes and contact,general contact,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like more information about your service.",n/a,approved
+/privacy-policy,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/subscription,Subscribe,subscription pricing card 1 month,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 1-month plan for 1 device ($23 USD). How can I pay?",pass,approved
+/subscription,Subscribe,subscription pricing card 3 months,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 3-month plan for 1 device ($37 USD). How can I pay?",pass,approved
+/subscription,Subscribe,subscription pricing card 6 months,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 6-month plan for 1 device ($47 USD). How can I pay?",pass,approved
+/subscription,Subscribe,subscription pricing card 12 months,subscription,https://wa.me/212753936672,"Hi Apollo IPTV! I'd like the 12-month plan for 1 device ($67 USD). How can I pay?",pass,approved
+/subscription,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/faq,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/iptv-usa-trends-2027,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/best-iptv-players-firestick,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/nfl-christmas-day-2026,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/nba-christmas-day-2026,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/college-football-playoff-2026-27,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/how-to-set-up-iptv-firestick-usa,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/tivimate-vs-iptv-smarters-pro,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/how-to-fix-iptv-buffering,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/iptv-smart-tv-usa,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved
+/blog/4k-iptv-streaming-usa,24/7 WhatsApp Support,shared footer,technical support,https://wa.me/212753936672,"Hi Apollo IPTV! I need help with my streaming service.",n/a,approved

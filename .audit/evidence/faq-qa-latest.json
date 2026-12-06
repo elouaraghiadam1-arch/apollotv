@@ -1,0 +1,22 @@
+{
+  "viewports": 6,
+  "h1": [
+    1
+  ],
+  "categories": [
+    6
+  ],
+  "faqCounts": [
+    30
+  ],
+  "faqAnswers": [
+    30
+  ],
+  "overflow": 0,
+  "brokenImages": 0,
+  "interactions": {
+    "focusedBefore": true,
+    "expanded": "true",
+    "answerVisible": true
+  }
+}

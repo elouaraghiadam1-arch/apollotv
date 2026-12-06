@@ -1,0 +1,531 @@
+{
+  "generatedAt": "2026-12-06T01:51:24.271Z",
+  "viewports": [
+    {
+      "width": 320,
+      "h1": 1,
+      "h2": 6,
+      "h3": 20,
+      "overflow": false,
+      "faqCount": 9,
+      "faqAnswers": 9,
+      "images": 1,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo TV",
+        "Apollo IPTV",
+        ""
+      ],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "h1": 1,
+      "h2": 6,
+      "h3": 20,
+      "overflow": false,
+      "faqCount": 9,
+      "faqAnswers": 9,
+      "images": 1,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo TV",
+        "Apollo IPTV",
+        ""
+      ],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 768,
+      "h1": 1,
+      "h2": 6,
+      "h3": 20,
+      "overflow": false,
+      "faqCount": 9,
+      "faqAnswers": 9,
+      "images": 1,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo TV",
+        "Apollo IPTV",
+        ""
+      ],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 1024,
+      "h1": 1,
+      "h2": 6,
+      "h3": 20,
+      "overflow": false,
+      "faqCount": 9,
+      "faqAnswers": 9,
+      "images": 1,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo TV",
+        "Apollo IPTV",
+        ""
+      ],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 1440,
+      "h1": 1,
+      "h2": 6,
+      "h3": 20,
+      "overflow": false,
+      "faqCount": 9,
+      "faqAnswers": 9,
+      "images": 1,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo TV",
+        "Apollo IPTV",
+        ""
+      ],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 1920,
+      "h1": 1,
+      "h2": 6,
+      "h3": 20,
+      "overflow": false,
+      "faqCount": 9,
+      "faqAnswers": 9,
+      "images": 1,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo TV",
+        "Apollo IPTV",
+        ""
+      ],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    }
+  ],
+  "interactions": {
+    "menuOpen": "true",
+    "faqExpanded": "true"
+  }
+}

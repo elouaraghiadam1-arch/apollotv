@@ -1,0 +1,902 @@
+[
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "6dd382976007c5cddd5e1ca21c3c110a3df88f76b084c4b2cd79e25598cdb87e",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "96b54f6c1f61621570809b3f36a652d5c30590b74e65ef017e1216d8ffc90a4d",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "84f8b5f533cd664df7de549282991f8bbeacfd14dad20cb7a21cf56eb70fda59",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "97df27e1c9d77836bea0eda657adc8d656c76e0ebc8bfb311552b50d65a7ffc5",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "4447a8de5291c7f6566f78f255221d0e52b6809e2802dd59da385fa083822014",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "4de5d8c34f129f84557c8bfa44f4612e7eb70113e105c0ec6ba9c3d5c7326cdd",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "a7de77662462f5904a6aa389ad6e2a2e87a083f8bb276c6fdaf0342c46b448fe",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "42c9fba41dbd2b029d53188bfa4b59bcceaa53f2a1de757d76665010e504247c",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-usa-trends-2027",
+    "file": "/images/blog/iptv-usa-trends-2027-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "5678261f59ca83d47505e8485ac362afb9ce7386d963d2056af60344c6c08d23",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "a410bdb04a6309c55d5ace24e0cf0ff70cc234b5492d938367a151637ef077f7",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "ca45bf5f59460632f928f303beb46dd68948f86a87499d2cb84dc54e2736ddfa",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "738f075ab7d75cd4c2ef7a2e7d0aca6093f2581054912d0a7f81c14600c56f9c",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "3aa0e4be856930864cc2d1e163c95c8206ff169e6ef946630318f079d4c3421b",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "e4913da145868b6ee147bbd09ee26a69456c75fb3410b99bde41e1345954c601",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "3d9025548e4dc6febc6407731ffeec7ded73dfc2aee32a33e432b3505e608b89",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "e0ea730e2bc3dda5acbc17294405f70e2dfda7ce5728cf71f9c145a1031292c0",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "a18068c2405ba2800267aae0f187f8445c9aee4cfd491445f5dfe308b1a174bd",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-players",
+    "file": "/images/blog/firestick-players-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "0027a89f6e6e165b3837847688195ca629f4980351cea9651cbef6e0b215df2f",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "3acf8e8c09b8ed0b45dea8fe8df6a69a9c4d79edac8314f50c96b3002b414238",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "089edd5da33d9b1f5b2440b24de3ab3183770b053293044be05ef35e6a6f1cf4",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "46852fb1cb8e0f9ee2b5639f65831b3626d538919c164a2f17c71725f9a2fb9c",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "8fceddbac72be243bf9ae5e884fbbac4a52016cdcfb5880bcb2d118cd58e8ead",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "ec2e468830addf7beaf7071a6f4b53948ef0dfb546113c60dd46e7fce9960cf5",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "cc2c4f3546b4dd22d84cd7564bb20b8102cba1317a9da0a38d3600bfcf9754fb",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "dc66c805389496a502bd8fbaa3c533f8bf1966ee6aed46fc90216bf5be2d5c1e",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "2d91178c72fd068b3cd7baff14634c42aa12a16cccd6be9ec8b7333ce14bb401",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nfl-christmas-day-2026",
+    "file": "/images/blog/nfl-christmas-day-2026-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "d401a1223603e2c5596adfc6253960a8d2ae5e72b6c7c37400008d035e3673b2",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "abfe20e23e9552b9b52a7c7a1005c50df073fd3f164947be5d4d32e2dbe373be",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "9cfc92a18afd8d832f1ff1c0d19970938fde3720ff418e11f370534df3b03d0c",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "2a07b290ceca9c1d1d3cae66fa19150de9f5e423c93d9522c71c6828e7b06fc2",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "4fd2d0b01af05462cb39f40324c8ac23d41c35f1ed52488e4ca9cb97100062a7",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "a821355c00c0865673e9b34a5185f64cc11292de8f13b6a14c7673f72d0171ed",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "1cb2f68673ce1d944cbc7de1cf45722116ae3fde29acfdda42ab9cff441f72e4",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "c9193aaa89077c8e72c0ad63fd338134048284699fea3009672703064447ff4b",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "1f32f3e0c26ac7d7ed911ac167b3f88d2e8d1e220f15b33a9e0b0fbfc7f660af",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "nba-christmas-day-2026",
+    "file": "/images/blog/nba-christmas-day-2026-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "5f418feaf50072643e0aead29ce7244dd0f9a801bccc2327e8ebb57e962f8632",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "f087173c3f0e94a89ee013b5946de317d66816d5961d1791ef7929889f68f873",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "83b55be2a695d767d912897ab27bc6d94818ed04c9d5a52b63101ed76df938a3",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "32f30a83b5975124b1fc9b44ad1da3fe3e19dc30f9f5b17764656e45e77e9c0f",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "8a9ec1b68b34b3d923c158b4083b1aa2758fb17b3ebd4a3e41f7601e68aefab8",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "cab3b605694da09a709835b95426d371b8a89105be8191fcd38dfded38455d33",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "17cd0f2f696e3792db9dd533b73148119b98eaf37c7e64fdac7e34e3a995021f",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "a6dc12288c8f16c913182e0874d92e0837699613db2bf132339180ba4be17b17",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "71589da665801655ba5cf31ace81eab6d281751821acb78f3172a56b94124f84",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "college-football-playoff-2026-27",
+    "file": "/images/blog/college-football-playoff-2026-27-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "bf623827975584d95e928ccbe07654961073ef0748ad2bdef216efa0675e051b",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "695b77de6a3ce09614c4b9d3232c9afda59368f223792b18af6a3fe5b80d2ccc",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "18f8af6df033a813be6f84978dbd6d10f72ce99f8556b47c9c2a2823e431dfe0",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "cdfafe55d2e4340a3c6faf56871c3bd380bfff20aa7ce835eb541ce303a8275e",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "24131ee469e455612a72e0c50d4528688c6cb34a0e903cfe2a670f299a6ad246",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "24db5e600a1bc28604e7e84bb904f72bf0aa40c437cec29fd8ffa4832cd2ebc3",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "87f42310175497ac7d65198454cd2331e3e57ff68d9b37ea268637455dc9fedf",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "6dcf7cbc5e37c2a4426201e43acd20c2286fb41a87f3f0006bf76b01aae84731",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "2d787541606dff5eac877db8803c758cb27fda72f808d5da38182fc5001e1042",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "firestick-setup-usa",
+    "file": "/images/blog/firestick-setup-usa-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "e943392f138392c0cafbdb7714b4f42c99c42d8e0b3e3a80254b0b62ff0af6e7",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "297e9fa8861f0c43429206e1bd9e64a16309bd418af310b6ba4e52dcb6649cc5",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "08a4e7eab910ed7eed34578397641432d88f58c4cdfb082c67d993491cf1c2c1",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "e4ac2912b592780c189c993343b38cdec5aaf71502021e7d977aa494c1fe851c",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "975d542f3075edd66b2b81e7250042a03b8f011d79004874edb458211e8b768b",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "6effbfbe43e65ec9281722f5be5e0210cb5ce84145bc9bfceb5de4681f3048fc",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "7856411b16b349d3768daf1cccfbc5ba4163e0c849f4c7d8c1f5e566efba04c8",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "8fea907b3bea000e87f4c40ecd3ba226bb37d3db64a309b2e5fa924fa81de225",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "6b8583a20cf572d157214a7c7d701cbc8a1bc9980aa73f8f1e7578a7729526f9",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "tivimate-vs-smarters",
+    "file": "/images/blog/tivimate-vs-smarters-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "c496e2f96fe9109a395e19e8ba317fc0593b8eef0f95cbb189c5d7adb89d3df0",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "1cc1acb2de335626a20d43db852119d6617ac9530fd68acf9dfeced397802574",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "0a69ae2aef9765096462c17f5ae1e7ab4bf0b43fbab182e92fcf4932829348de",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "36b63a708d29ed010c407c8ceb7923d396a99844cdff3806e26ee7edea9d4ffa",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "009c3fc259ca3be7b0b5f9c51715bd4f5b1c31526797312f0144730a58f72480",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "60df8dbd15f3445c33666ef0c5d21748c419b9250dcfa4bfc47d3e34c878518a",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "f0c88253ee42b14007b2fd45d96d099b07f0f90ff3b5c1144d4d1e7d9760b731",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "e396a8893d4b7fabb0d01788d37e8ed812b747ec3085de5480d8c2f703356bd7",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "bae0ebff11bba1ff00a369c668ddcb41ff01fb490f6e124d2e07fbba122addd9",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-buffering-fix",
+    "file": "/images/blog/iptv-buffering-fix-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "14ec115f2f0857a8d96c81baf3545219aebe8c0aaa9bccf32e7d17436b3b2633",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "88118b61450442fa4db3cd0fc9c5151443ab6f410d64fa855d4dff9efd3337ce",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "b86abf78bb050cde111beb6e45ce582210516414ff8152acc492396abfc4154e",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "9ff617d3fdc26ac553e5b70a6d0ca380a2f05220524502be9f04a502b1fc9259",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "075cb4202aa2b95aec47f69258b29e7bc4bdb08fe65ededb1a77dbf2eb63cf28",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "362ef89185cb23c9df2f0882a94d60bd1c066245c6acd4cd988247af92963931",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "cd9743fb1a450f7ef96f38d6165e2ada50ec070a1da188e8ba77d8763adbda26",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "f5b371807f0c9d45664ce7071c9dc0866f91d0206127a6e0eec5404da0e63812",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "e660ef87f2b4d14e8333a7c647009e0f826b393dc46bf501cdde5f91e2c9fc51",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "iptv-smart-tv-usa",
+    "file": "/images/blog/iptv-smart-tv-usa-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "3978e7a69f99d60500161b990c9751982e20f7a67d655806fd3751598886f1d9",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-overview.webp",
+    "width": 1200,
+    "height": 630,
+    "sha256": "04bfbedfc4620cf587f0b17c1dd6e51f032a4be444a743922584e5483031b21b",
+    "kind": "hero",
+    "caption": "overview",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-1.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "3d86717ea3c4490f8203bfbf6b7dfcb67186796411bb24fe937a16d22af04570",
+    "kind": "supporting",
+    "caption": "device map",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-2.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "a3fa261c0cd8710ff01511c846ff02b93a7e56a9c4c250f112fb15f97e4f0a34",
+    "kind": "supporting",
+    "caption": "step checklist",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-3.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "56558f0135a1c8b2b4948a8139381a685eb7461ebf6041802a463e0df68e9b86",
+    "kind": "supporting",
+    "caption": "comparison",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-4.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "7a898b14a7fdfca817806a2a6d91afa50f635b1ad013da3718f9d377845e52c9",
+    "kind": "supporting",
+    "caption": "settings",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-5.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "df35444e23cf2387a7ed9cb14723d9e01e87925b3600a365f781e2e5c1dca893",
+    "kind": "supporting",
+    "caption": "performance",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-6.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "403e9b4c11fa7b358d7f57f2df94afe98bd8b44988d9d6a4c81e3f91a58eeb83",
+    "kind": "supporting",
+    "caption": "home setup",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-7.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "6707f8a1d21c68ea797c6322c8ef95d542e12a4d675c014edeeb2ae4bdeb92ab",
+    "kind": "supporting",
+    "caption": "troubleshooting",
+    "provenance": "original project-generated illustration"
+  },
+  {
+    "article": "4k-iptv-streaming-usa",
+    "file": "/images/blog/4k-iptv-streaming-usa-detail-8.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "a5f43cc514224301ddb67766a76288d543fc7df9c4a9dd3db284adc826f0508f",
+    "kind": "supporting",
+    "caption": "summary",
+    "provenance": "original project-generated illustration"
+  }
+]

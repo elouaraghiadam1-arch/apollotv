@@ -1,0 +1,62 @@
+{
+  "viewports": 6,
+  "h1": [
+    1
+  ],
+  "h2": [
+    10
+  ],
+  "h3": [
+    20
+  ],
+  "overflow": 0,
+  "brokenImages": 0,
+  "homepageBrand": [
+    [
+      "",
+      "Home",
+      "Apollo IPTV",
+      "Apollo TV",
+      ""
+    ],
+    [
+      "",
+      "Home",
+      "Apollo IPTV",
+      "Apollo TV",
+      ""
+    ],
+    [
+      "",
+      "Home",
+      "Apollo IPTV",
+      "Apollo TV",
+      ""
+    ],
+    [
+      "",
+      "Home",
+      "Apollo IPTV",
+      "Apollo TV",
+      ""
+    ],
+    [
+      "",
+      "Home",
+      "Apollo IPTV",
+      "Apollo TV",
+      ""
+    ],
+    [
+      "",
+      "Home",
+      "Apollo IPTV",
+      "Apollo TV",
+      ""
+    ]
+  ],
+  "interactions": {
+    "menuExpanded": "true",
+    "mobileNavPresent": true
+  }
+}

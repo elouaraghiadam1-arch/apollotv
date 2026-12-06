@@ -1,0 +1,17 @@
+{
+  "viewports": 6,
+  "h1": [
+    1
+  ],
+  "faqCounts": [
+    8
+  ],
+  "faqAnswers": [
+    8
+  ],
+  "overflow": 0,
+  "interactions": {
+    "menuOpen": "true",
+    "faqExpanded": "true"
+  }
+}

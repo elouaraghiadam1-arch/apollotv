@@ -1,0 +1,2272 @@
+{
+  "generatedAt": "2026-12-06T01:54:16.037Z",
+  "viewports": [
+    {
+      "width": 320,
+      "h1": 1,
+      "h2": 10,
+      "h3": 8,
+      "categories": 6,
+      "faqCount": 31,
+      "faqAnswers": 31,
+      "uniqueQuestions": 31,
+      "answersInHtml": 31,
+      "words": 680,
+      "apolloIptv": 11,
+      "apolloTv": 8,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo IPTV",
+        "Apollo TV",
+        ""
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "name": "Apollo IPTV FAQ & Apollo TV Help Center | USA",
+              "description": "Find answers to common Apollo IPTV and Apollo TV questions about subscriptions, compatible devices, setup, streaming quality, and support.",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "FAQ",
+                  "item": "/faq"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo IPTV is the search-facing name used on this site for the Apollo Group TV streaming subscription service. It describes an internet-delivered television setup that uses an account, compatible software, a supported device, and an internet connection rather than a traditional broadcast box."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo TV is another name customers may use when looking for the Apollo Group TV service presented here. It is a service name used on this site, not a claim of affiliation with an unrelated Apollo business, manufacturer, broadcaster, or platform owner."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does IPTV work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV delivers video using Internet Protocol networks. A compatible player requests an authorized stream, the device decodes it, and the television or screen displays it; quality depends on the source, account, app, hardware, display, and network working together."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between an IPTV service and an IPTV player app?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An IPTV service provides the account or authorized stream access, while a player app is software that organizes and plays a playlist or account. A player does not automatically include channels, create content rights, or prove that a service works on every platform."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is IPTV legal in the United States?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV is a delivery technology and can be legal when the service distributes content with the necessary authorization. Legality depends on the provider, the content rights, and how the streams are distributed, so customers should review the service terms and request clarification before subscribing."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What subscription durations are available?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The available terms are 1, 3, 6, and 12 months. Each plan card shows the total for the selected term and device tier in USD, rather than presenting a separate monthly installment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much does Apollo IPTV cost?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Approved totals range from $23 for 1 month and 1 device to $342 for 12 months and 4 devices. The complete pricing table is $23/$37/$47/$67 for 1 device, $39/$63/$80/$114 for 2 devices, $78/$126/$160/$228 for 3 devices, and $117/$189/$240/$342 for 4 devices across 1, 3, 6, and 12 months."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do the 1-, 2-, 3-, and 4-device tiers mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The tiers identify the number of devices included in the selected subscription option. They should not be treated as an automatic promise about simultaneous streams, app behavior, or every possible household arrangement; ask support about your intended use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I choose the right subscription plan?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose the exact term you want and start with the number of supported devices you actually plan to use. Check compatibility on the Devices page and compare the approved USD totals on the Subscription page before opening the existing subscription flow."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Who should I contact with subscription questions?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the existing subscription flow or the Contact page for questions about a plan, account, device tier, renewal, billing, or setup. Ask for clarification before sending information through a channel that is not linked from this website."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does my subscription renew automatically?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Your Apollo IPTV subscription does not renew automatically. To renew your plan, contact us through WhatsApp and confirm your preferred subscription duration and device option. The website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Amazon Firestick or Fire TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Fire TV and Fire TV Stick are listed device paths, but the exact model, Fire OS version, player route, and current provider instructions still matter. Check the Firestick setup guide and confirm the route before relying on a particular device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo TV work on Android TV or Google TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android TV and Google TV can use compatible Android TV player routes when the app, account format, device, and remote are supported. Confirm the exact model and current Play Store or provider instructions rather than assuming every Android app works on every Google TV device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo IPTV on a Samsung or LG Smart TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Samsung and LG use separate Tizen and webOS ecosystems, so native support depends on the exact model, region, store listing, and current instructions. Do not transfer Fire TV or Android installation steps to either platform without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Roku or Apple TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Native Apollo-specific support for Roku and Apple TV is not verified on this site. Check the current Roku channel store or Apple App Store and ask support before treating either platform as a confirmed setup path."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo TV on phones, tablets, or computers?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android and iOS are listed device categories, but the exact app, operating-system version, account method, and screen controls require confirmation. Windows and macOS support is not verified here, so ask support before subscribing specifically for computer use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I prepare before installing a player?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Identify the exact device and operating system, connect it to a stable network, check the official app store or approved app route, and review the plan and device tier you want. This prevents an app or instruction for one platform from being applied to another."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which application should I use for Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the player or application route confirmed for your exact device, operating system, and account. There is no single universal app claimed here for Fire TV, Android TV, Smart TV, Roku, Apple TV, phones, and computers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does Apollo TV activation work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Activation starts when you select a plan and use the existing pre-filled WhatsApp subscription flow. The support team explains the next account and configuration steps; this site does not promise a fixed activation time or a particular credential-delivery method."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I do if the installation instructions do not match my device?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Stop before installing unverified software, record the device model and operating-system version, and contact support through the official Contact page or subscription flow. Platform security should not be bypassed to force an unsupported installation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I test the setup after activation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Open the confirmed player, enter the account information exactly as provided, and test playback on the intended device and network. Check one stream first, then note the app, device, connection type, and error pattern if something fails."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why does IPTV keep buffering?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Buffering can come from weak or congested Wi-Fi, router load, device heat, app state, account issues, source conditions, or insufficient usable capacity for the selected stream. Change one variable at a time so you can identify the likely cause instead of reinstalling everything at once."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What internet speed is needed for IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There is no single speed that guarantees every IPTV stream. Stable usable capacity, headroom for other household traffic, Wi-Fi quality, device capability, and the source bitrate all matter; test the connection where the screen is located, not only beside the router."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is Ethernet better than Wi-Fi for streaming?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ethernet can reduce wireless interference and make the connection between the router and device more predictable. Good Wi-Fi can also work, but compare both paths at the same time and location before concluding that the internet service or the player is at fault."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need for HD or 4K playback?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "HD and 4K playback require a capable source, player, device, display, HDMI path where applicable, and stable network with enough headroom. A 4K television does not turn every stream into 4K, and stable HD is preferable to interrupted higher resolution."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I check when playback stops or an app will not sign in?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Check the account details, device date and time, app state, network path, available storage, software updates, and whether the problem affects one stream or all streams. Record the exact error and contact support if the issue remains after a controlled restart and network check."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I contact Apollo IPTV support?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the Contact page or the existing WhatsApp subscription flow for account, plan, compatibility, setup, and troubleshooting questions. Availability does not guarantee an immediate response; use links from this website and avoid sharing credentials through an unverified contact channel."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about renewing my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support through WhatsApp and confirm your preferred subscription duration and device option. Customers choose whether to renew, requests are handled manually, and the website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I change the devices associated with my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask support before moving an account to different hardware or changing a device tier. The site lists 1- to 4-device options, but it does not promise a transfer, upgrade, downgrade, or simultaneous-use result without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How should I protect my account?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the official support route, keep account details private, avoid reusing credentials, and do not share login information in public posts or with an unverified installer. Sign out on hardware you no longer control and contact support if you suspect unauthorized access."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about billing, refunds, or a policy that is not listed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support and request the current policy before making a purchase or change. If a specific refund, cancellation, billing, or account outcome is not stated on the applicable policy page, it should be treated as unconfirmed rather than assumed."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "images": 0,
+      "brokenImageSrcs": [],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "h1": 1,
+      "h2": 10,
+      "h3": 8,
+      "categories": 6,
+      "faqCount": 31,
+      "faqAnswers": 31,
+      "uniqueQuestions": 31,
+      "answersInHtml": 31,
+      "words": 680,
+      "apolloIptv": 11,
+      "apolloTv": 8,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo IPTV",
+        "Apollo TV",
+        ""
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "name": "Apollo IPTV FAQ & Apollo TV Help Center | USA",
+              "description": "Find answers to common Apollo IPTV and Apollo TV questions about subscriptions, compatible devices, setup, streaming quality, and support.",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "FAQ",
+                  "item": "/faq"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo IPTV is the search-facing name used on this site for the Apollo Group TV streaming subscription service. It describes an internet-delivered television setup that uses an account, compatible software, a supported device, and an internet connection rather than a traditional broadcast box."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo TV is another name customers may use when looking for the Apollo Group TV service presented here. It is a service name used on this site, not a claim of affiliation with an unrelated Apollo business, manufacturer, broadcaster, or platform owner."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does IPTV work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV delivers video using Internet Protocol networks. A compatible player requests an authorized stream, the device decodes it, and the television or screen displays it; quality depends on the source, account, app, hardware, display, and network working together."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between an IPTV service and an IPTV player app?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An IPTV service provides the account or authorized stream access, while a player app is software that organizes and plays a playlist or account. A player does not automatically include channels, create content rights, or prove that a service works on every platform."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is IPTV legal in the United States?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV is a delivery technology and can be legal when the service distributes content with the necessary authorization. Legality depends on the provider, the content rights, and how the streams are distributed, so customers should review the service terms and request clarification before subscribing."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What subscription durations are available?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The available terms are 1, 3, 6, and 12 months. Each plan card shows the total for the selected term and device tier in USD, rather than presenting a separate monthly installment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much does Apollo IPTV cost?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Approved totals range from $23 for 1 month and 1 device to $342 for 12 months and 4 devices. The complete pricing table is $23/$37/$47/$67 for 1 device, $39/$63/$80/$114 for 2 devices, $78/$126/$160/$228 for 3 devices, and $117/$189/$240/$342 for 4 devices across 1, 3, 6, and 12 months."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do the 1-, 2-, 3-, and 4-device tiers mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The tiers identify the number of devices included in the selected subscription option. They should not be treated as an automatic promise about simultaneous streams, app behavior, or every possible household arrangement; ask support about your intended use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I choose the right subscription plan?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose the exact term you want and start with the number of supported devices you actually plan to use. Check compatibility on the Devices page and compare the approved USD totals on the Subscription page before opening the existing subscription flow."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Who should I contact with subscription questions?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the existing subscription flow or the Contact page for questions about a plan, account, device tier, renewal, billing, or setup. Ask for clarification before sending information through a channel that is not linked from this website."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does my subscription renew automatically?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Your Apollo IPTV subscription does not renew automatically. To renew your plan, contact us through WhatsApp and confirm your preferred subscription duration and device option. The website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Amazon Firestick or Fire TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Fire TV and Fire TV Stick are listed device paths, but the exact model, Fire OS version, player route, and current provider instructions still matter. Check the Firestick setup guide and confirm the route before relying on a particular device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo TV work on Android TV or Google TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android TV and Google TV can use compatible Android TV player routes when the app, account format, device, and remote are supported. Confirm the exact model and current Play Store or provider instructions rather than assuming every Android app works on every Google TV device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo IPTV on a Samsung or LG Smart TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Samsung and LG use separate Tizen and webOS ecosystems, so native support depends on the exact model, region, store listing, and current instructions. Do not transfer Fire TV or Android installation steps to either platform without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Roku or Apple TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Native Apollo-specific support for Roku and Apple TV is not verified on this site. Check the current Roku channel store or Apple App Store and ask support before treating either platform as a confirmed setup path."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo TV on phones, tablets, or computers?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android and iOS are listed device categories, but the exact app, operating-system version, account method, and screen controls require confirmation. Windows and macOS support is not verified here, so ask support before subscribing specifically for computer use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I prepare before installing a player?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Identify the exact device and operating system, connect it to a stable network, check the official app store or approved app route, and review the plan and device tier you want. This prevents an app or instruction for one platform from being applied to another."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which application should I use for Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the player or application route confirmed for your exact device, operating system, and account. There is no single universal app claimed here for Fire TV, Android TV, Smart TV, Roku, Apple TV, phones, and computers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does Apollo TV activation work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Activation starts when you select a plan and use the existing pre-filled WhatsApp subscription flow. The support team explains the next account and configuration steps; this site does not promise a fixed activation time or a particular credential-delivery method."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I do if the installation instructions do not match my device?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Stop before installing unverified software, record the device model and operating-system version, and contact support through the official Contact page or subscription flow. Platform security should not be bypassed to force an unsupported installation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I test the setup after activation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Open the confirmed player, enter the account information exactly as provided, and test playback on the intended device and network. Check one stream first, then note the app, device, connection type, and error pattern if something fails."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why does IPTV keep buffering?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Buffering can come from weak or congested Wi-Fi, router load, device heat, app state, account issues, source conditions, or insufficient usable capacity for the selected stream. Change one variable at a time so you can identify the likely cause instead of reinstalling everything at once."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What internet speed is needed for IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There is no single speed that guarantees every IPTV stream. Stable usable capacity, headroom for other household traffic, Wi-Fi quality, device capability, and the source bitrate all matter; test the connection where the screen is located, not only beside the router."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is Ethernet better than Wi-Fi for streaming?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ethernet can reduce wireless interference and make the connection between the router and device more predictable. Good Wi-Fi can also work, but compare both paths at the same time and location before concluding that the internet service or the player is at fault."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need for HD or 4K playback?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "HD and 4K playback require a capable source, player, device, display, HDMI path where applicable, and stable network with enough headroom. A 4K television does not turn every stream into 4K, and stable HD is preferable to interrupted higher resolution."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I check when playback stops or an app will not sign in?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Check the account details, device date and time, app state, network path, available storage, software updates, and whether the problem affects one stream or all streams. Record the exact error and contact support if the issue remains after a controlled restart and network check."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I contact Apollo IPTV support?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the Contact page or the existing WhatsApp subscription flow for account, plan, compatibility, setup, and troubleshooting questions. Availability does not guarantee an immediate response; use links from this website and avoid sharing credentials through an unverified contact channel."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about renewing my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support through WhatsApp and confirm your preferred subscription duration and device option. Customers choose whether to renew, requests are handled manually, and the website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I change the devices associated with my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask support before moving an account to different hardware or changing a device tier. The site lists 1- to 4-device options, but it does not promise a transfer, upgrade, downgrade, or simultaneous-use result without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How should I protect my account?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the official support route, keep account details private, avoid reusing credentials, and do not share login information in public posts or with an unverified installer. Sign out on hardware you no longer control and contact support if you suspect unauthorized access."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about billing, refunds, or a policy that is not listed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support and request the current policy before making a purchase or change. If a specific refund, cancellation, billing, or account outcome is not stated on the applicable policy page, it should be treated as unconfirmed rather than assumed."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "images": 0,
+      "brokenImageSrcs": [],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 768,
+      "h1": 1,
+      "h2": 10,
+      "h3": 8,
+      "categories": 6,
+      "faqCount": 31,
+      "faqAnswers": 31,
+      "uniqueQuestions": 31,
+      "answersInHtml": 31,
+      "words": 680,
+      "apolloIptv": 11,
+      "apolloTv": 8,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo IPTV",
+        "Apollo TV",
+        ""
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "name": "Apollo IPTV FAQ & Apollo TV Help Center | USA",
+              "description": "Find answers to common Apollo IPTV and Apollo TV questions about subscriptions, compatible devices, setup, streaming quality, and support.",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "FAQ",
+                  "item": "/faq"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo IPTV is the search-facing name used on this site for the Apollo Group TV streaming subscription service. It describes an internet-delivered television setup that uses an account, compatible software, a supported device, and an internet connection rather than a traditional broadcast box."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo TV is another name customers may use when looking for the Apollo Group TV service presented here. It is a service name used on this site, not a claim of affiliation with an unrelated Apollo business, manufacturer, broadcaster, or platform owner."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does IPTV work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV delivers video using Internet Protocol networks. A compatible player requests an authorized stream, the device decodes it, and the television or screen displays it; quality depends on the source, account, app, hardware, display, and network working together."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between an IPTV service and an IPTV player app?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An IPTV service provides the account or authorized stream access, while a player app is software that organizes and plays a playlist or account. A player does not automatically include channels, create content rights, or prove that a service works on every platform."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is IPTV legal in the United States?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV is a delivery technology and can be legal when the service distributes content with the necessary authorization. Legality depends on the provider, the content rights, and how the streams are distributed, so customers should review the service terms and request clarification before subscribing."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What subscription durations are available?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The available terms are 1, 3, 6, and 12 months. Each plan card shows the total for the selected term and device tier in USD, rather than presenting a separate monthly installment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much does Apollo IPTV cost?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Approved totals range from $23 for 1 month and 1 device to $342 for 12 months and 4 devices. The complete pricing table is $23/$37/$47/$67 for 1 device, $39/$63/$80/$114 for 2 devices, $78/$126/$160/$228 for 3 devices, and $117/$189/$240/$342 for 4 devices across 1, 3, 6, and 12 months."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do the 1-, 2-, 3-, and 4-device tiers mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The tiers identify the number of devices included in the selected subscription option. They should not be treated as an automatic promise about simultaneous streams, app behavior, or every possible household arrangement; ask support about your intended use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I choose the right subscription plan?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose the exact term you want and start with the number of supported devices you actually plan to use. Check compatibility on the Devices page and compare the approved USD totals on the Subscription page before opening the existing subscription flow."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Who should I contact with subscription questions?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the existing subscription flow or the Contact page for questions about a plan, account, device tier, renewal, billing, or setup. Ask for clarification before sending information through a channel that is not linked from this website."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does my subscription renew automatically?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Your Apollo IPTV subscription does not renew automatically. To renew your plan, contact us through WhatsApp and confirm your preferred subscription duration and device option. The website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Amazon Firestick or Fire TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Fire TV and Fire TV Stick are listed device paths, but the exact model, Fire OS version, player route, and current provider instructions still matter. Check the Firestick setup guide and confirm the route before relying on a particular device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo TV work on Android TV or Google TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android TV and Google TV can use compatible Android TV player routes when the app, account format, device, and remote are supported. Confirm the exact model and current Play Store or provider instructions rather than assuming every Android app works on every Google TV device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo IPTV on a Samsung or LG Smart TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Samsung and LG use separate Tizen and webOS ecosystems, so native support depends on the exact model, region, store listing, and current instructions. Do not transfer Fire TV or Android installation steps to either platform without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Roku or Apple TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Native Apollo-specific support for Roku and Apple TV is not verified on this site. Check the current Roku channel store or Apple App Store and ask support before treating either platform as a confirmed setup path."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo TV on phones, tablets, or computers?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android and iOS are listed device categories, but the exact app, operating-system version, account method, and screen controls require confirmation. Windows and macOS support is not verified here, so ask support before subscribing specifically for computer use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I prepare before installing a player?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Identify the exact device and operating system, connect it to a stable network, check the official app store or approved app route, and review the plan and device tier you want. This prevents an app or instruction for one platform from being applied to another."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which application should I use for Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the player or application route confirmed for your exact device, operating system, and account. There is no single universal app claimed here for Fire TV, Android TV, Smart TV, Roku, Apple TV, phones, and computers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does Apollo TV activation work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Activation starts when you select a plan and use the existing pre-filled WhatsApp subscription flow. The support team explains the next account and configuration steps; this site does not promise a fixed activation time or a particular credential-delivery method."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I do if the installation instructions do not match my device?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Stop before installing unverified software, record the device model and operating-system version, and contact support through the official Contact page or subscription flow. Platform security should not be bypassed to force an unsupported installation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I test the setup after activation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Open the confirmed player, enter the account information exactly as provided, and test playback on the intended device and network. Check one stream first, then note the app, device, connection type, and error pattern if something fails."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why does IPTV keep buffering?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Buffering can come from weak or congested Wi-Fi, router load, device heat, app state, account issues, source conditions, or insufficient usable capacity for the selected stream. Change one variable at a time so you can identify the likely cause instead of reinstalling everything at once."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What internet speed is needed for IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There is no single speed that guarantees every IPTV stream. Stable usable capacity, headroom for other household traffic, Wi-Fi quality, device capability, and the source bitrate all matter; test the connection where the screen is located, not only beside the router."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is Ethernet better than Wi-Fi for streaming?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ethernet can reduce wireless interference and make the connection between the router and device more predictable. Good Wi-Fi can also work, but compare both paths at the same time and location before concluding that the internet service or the player is at fault."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need for HD or 4K playback?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "HD and 4K playback require a capable source, player, device, display, HDMI path where applicable, and stable network with enough headroom. A 4K television does not turn every stream into 4K, and stable HD is preferable to interrupted higher resolution."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I check when playback stops or an app will not sign in?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Check the account details, device date and time, app state, network path, available storage, software updates, and whether the problem affects one stream or all streams. Record the exact error and contact support if the issue remains after a controlled restart and network check."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I contact Apollo IPTV support?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the Contact page or the existing WhatsApp subscription flow for account, plan, compatibility, setup, and troubleshooting questions. Availability does not guarantee an immediate response; use links from this website and avoid sharing credentials through an unverified contact channel."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about renewing my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support through WhatsApp and confirm your preferred subscription duration and device option. Customers choose whether to renew, requests are handled manually, and the website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I change the devices associated with my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask support before moving an account to different hardware or changing a device tier. The site lists 1- to 4-device options, but it does not promise a transfer, upgrade, downgrade, or simultaneous-use result without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How should I protect my account?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the official support route, keep account details private, avoid reusing credentials, and do not share login information in public posts or with an unverified installer. Sign out on hardware you no longer control and contact support if you suspect unauthorized access."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about billing, refunds, or a policy that is not listed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support and request the current policy before making a purchase or change. If a specific refund, cancellation, billing, or account outcome is not stated on the applicable policy page, it should be treated as unconfirmed rather than assumed."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "images": 0,
+      "brokenImageSrcs": [],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 1024,
+      "h1": 1,
+      "h2": 10,
+      "h3": 8,
+      "categories": 6,
+      "faqCount": 31,
+      "faqAnswers": 31,
+      "uniqueQuestions": 31,
+      "answersInHtml": 31,
+      "words": 680,
+      "apolloIptv": 11,
+      "apolloTv": 8,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo IPTV",
+        "Apollo TV",
+        ""
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "name": "Apollo IPTV FAQ & Apollo TV Help Center | USA",
+              "description": "Find answers to common Apollo IPTV and Apollo TV questions about subscriptions, compatible devices, setup, streaming quality, and support.",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "FAQ",
+                  "item": "/faq"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo IPTV is the search-facing name used on this site for the Apollo Group TV streaming subscription service. It describes an internet-delivered television setup that uses an account, compatible software, a supported device, and an internet connection rather than a traditional broadcast box."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo TV is another name customers may use when looking for the Apollo Group TV service presented here. It is a service name used on this site, not a claim of affiliation with an unrelated Apollo business, manufacturer, broadcaster, or platform owner."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does IPTV work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV delivers video using Internet Protocol networks. A compatible player requests an authorized stream, the device decodes it, and the television or screen displays it; quality depends on the source, account, app, hardware, display, and network working together."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between an IPTV service and an IPTV player app?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An IPTV service provides the account or authorized stream access, while a player app is software that organizes and plays a playlist or account. A player does not automatically include channels, create content rights, or prove that a service works on every platform."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is IPTV legal in the United States?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV is a delivery technology and can be legal when the service distributes content with the necessary authorization. Legality depends on the provider, the content rights, and how the streams are distributed, so customers should review the service terms and request clarification before subscribing."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What subscription durations are available?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The available terms are 1, 3, 6, and 12 months. Each plan card shows the total for the selected term and device tier in USD, rather than presenting a separate monthly installment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much does Apollo IPTV cost?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Approved totals range from $23 for 1 month and 1 device to $342 for 12 months and 4 devices. The complete pricing table is $23/$37/$47/$67 for 1 device, $39/$63/$80/$114 for 2 devices, $78/$126/$160/$228 for 3 devices, and $117/$189/$240/$342 for 4 devices across 1, 3, 6, and 12 months."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do the 1-, 2-, 3-, and 4-device tiers mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The tiers identify the number of devices included in the selected subscription option. They should not be treated as an automatic promise about simultaneous streams, app behavior, or every possible household arrangement; ask support about your intended use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I choose the right subscription plan?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose the exact term you want and start with the number of supported devices you actually plan to use. Check compatibility on the Devices page and compare the approved USD totals on the Subscription page before opening the existing subscription flow."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Who should I contact with subscription questions?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the existing subscription flow or the Contact page for questions about a plan, account, device tier, renewal, billing, or setup. Ask for clarification before sending information through a channel that is not linked from this website."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does my subscription renew automatically?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Your Apollo IPTV subscription does not renew automatically. To renew your plan, contact us through WhatsApp and confirm your preferred subscription duration and device option. The website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Amazon Firestick or Fire TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Fire TV and Fire TV Stick are listed device paths, but the exact model, Fire OS version, player route, and current provider instructions still matter. Check the Firestick setup guide and confirm the route before relying on a particular device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo TV work on Android TV or Google TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android TV and Google TV can use compatible Android TV player routes when the app, account format, device, and remote are supported. Confirm the exact model and current Play Store or provider instructions rather than assuming every Android app works on every Google TV device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo IPTV on a Samsung or LG Smart TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Samsung and LG use separate Tizen and webOS ecosystems, so native support depends on the exact model, region, store listing, and current instructions. Do not transfer Fire TV or Android installation steps to either platform without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Roku or Apple TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Native Apollo-specific support for Roku and Apple TV is not verified on this site. Check the current Roku channel store or Apple App Store and ask support before treating either platform as a confirmed setup path."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo TV on phones, tablets, or computers?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android and iOS are listed device categories, but the exact app, operating-system version, account method, and screen controls require confirmation. Windows and macOS support is not verified here, so ask support before subscribing specifically for computer use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I prepare before installing a player?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Identify the exact device and operating system, connect it to a stable network, check the official app store or approved app route, and review the plan and device tier you want. This prevents an app or instruction for one platform from being applied to another."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which application should I use for Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the player or application route confirmed for your exact device, operating system, and account. There is no single universal app claimed here for Fire TV, Android TV, Smart TV, Roku, Apple TV, phones, and computers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does Apollo TV activation work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Activation starts when you select a plan and use the existing pre-filled WhatsApp subscription flow. The support team explains the next account and configuration steps; this site does not promise a fixed activation time or a particular credential-delivery method."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I do if the installation instructions do not match my device?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Stop before installing unverified software, record the device model and operating-system version, and contact support through the official Contact page or subscription flow. Platform security should not be bypassed to force an unsupported installation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I test the setup after activation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Open the confirmed player, enter the account information exactly as provided, and test playback on the intended device and network. Check one stream first, then note the app, device, connection type, and error pattern if something fails."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why does IPTV keep buffering?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Buffering can come from weak or congested Wi-Fi, router load, device heat, app state, account issues, source conditions, or insufficient usable capacity for the selected stream. Change one variable at a time so you can identify the likely cause instead of reinstalling everything at once."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What internet speed is needed for IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There is no single speed that guarantees every IPTV stream. Stable usable capacity, headroom for other household traffic, Wi-Fi quality, device capability, and the source bitrate all matter; test the connection where the screen is located, not only beside the router."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is Ethernet better than Wi-Fi for streaming?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ethernet can reduce wireless interference and make the connection between the router and device more predictable. Good Wi-Fi can also work, but compare both paths at the same time and location before concluding that the internet service or the player is at fault."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need for HD or 4K playback?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "HD and 4K playback require a capable source, player, device, display, HDMI path where applicable, and stable network with enough headroom. A 4K television does not turn every stream into 4K, and stable HD is preferable to interrupted higher resolution."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I check when playback stops or an app will not sign in?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Check the account details, device date and time, app state, network path, available storage, software updates, and whether the problem affects one stream or all streams. Record the exact error and contact support if the issue remains after a controlled restart and network check."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I contact Apollo IPTV support?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the Contact page or the existing WhatsApp subscription flow for account, plan, compatibility, setup, and troubleshooting questions. Availability does not guarantee an immediate response; use links from this website and avoid sharing credentials through an unverified contact channel."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about renewing my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support through WhatsApp and confirm your preferred subscription duration and device option. Customers choose whether to renew, requests are handled manually, and the website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I change the devices associated with my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask support before moving an account to different hardware or changing a device tier. The site lists 1- to 4-device options, but it does not promise a transfer, upgrade, downgrade, or simultaneous-use result without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How should I protect my account?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the official support route, keep account details private, avoid reusing credentials, and do not share login information in public posts or with an unverified installer. Sign out on hardware you no longer control and contact support if you suspect unauthorized access."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about billing, refunds, or a policy that is not listed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support and request the current policy before making a purchase or change. If a specific refund, cancellation, billing, or account outcome is not stated on the applicable policy page, it should be treated as unconfirmed rather than assumed."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "images": 0,
+      "brokenImageSrcs": [],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 1440,
+      "h1": 1,
+      "h2": 10,
+      "h3": 8,
+      "categories": 6,
+      "faqCount": 31,
+      "faqAnswers": 31,
+      "uniqueQuestions": 31,
+      "answersInHtml": 31,
+      "words": 692,
+      "apolloIptv": 11,
+      "apolloTv": 8,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo IPTV",
+        "Apollo TV",
+        ""
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "name": "Apollo IPTV FAQ & Apollo TV Help Center | USA",
+              "description": "Find answers to common Apollo IPTV and Apollo TV questions about subscriptions, compatible devices, setup, streaming quality, and support.",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "FAQ",
+                  "item": "/faq"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo IPTV is the search-facing name used on this site for the Apollo Group TV streaming subscription service. It describes an internet-delivered television setup that uses an account, compatible software, a supported device, and an internet connection rather than a traditional broadcast box."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo TV is another name customers may use when looking for the Apollo Group TV service presented here. It is a service name used on this site, not a claim of affiliation with an unrelated Apollo business, manufacturer, broadcaster, or platform owner."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does IPTV work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV delivers video using Internet Protocol networks. A compatible player requests an authorized stream, the device decodes it, and the television or screen displays it; quality depends on the source, account, app, hardware, display, and network working together."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between an IPTV service and an IPTV player app?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An IPTV service provides the account or authorized stream access, while a player app is software that organizes and plays a playlist or account. A player does not automatically include channels, create content rights, or prove that a service works on every platform."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is IPTV legal in the United States?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV is a delivery technology and can be legal when the service distributes content with the necessary authorization. Legality depends on the provider, the content rights, and how the streams are distributed, so customers should review the service terms and request clarification before subscribing."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What subscription durations are available?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The available terms are 1, 3, 6, and 12 months. Each plan card shows the total for the selected term and device tier in USD, rather than presenting a separate monthly installment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much does Apollo IPTV cost?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Approved totals range from $23 for 1 month and 1 device to $342 for 12 months and 4 devices. The complete pricing table is $23/$37/$47/$67 for 1 device, $39/$63/$80/$114 for 2 devices, $78/$126/$160/$228 for 3 devices, and $117/$189/$240/$342 for 4 devices across 1, 3, 6, and 12 months."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do the 1-, 2-, 3-, and 4-device tiers mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The tiers identify the number of devices included in the selected subscription option. They should not be treated as an automatic promise about simultaneous streams, app behavior, or every possible household arrangement; ask support about your intended use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I choose the right subscription plan?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose the exact term you want and start with the number of supported devices you actually plan to use. Check compatibility on the Devices page and compare the approved USD totals on the Subscription page before opening the existing subscription flow."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Who should I contact with subscription questions?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the existing subscription flow or the Contact page for questions about a plan, account, device tier, renewal, billing, or setup. Ask for clarification before sending information through a channel that is not linked from this website."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does my subscription renew automatically?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Your Apollo IPTV subscription does not renew automatically. To renew your plan, contact us through WhatsApp and confirm your preferred subscription duration and device option. The website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Amazon Firestick or Fire TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Fire TV and Fire TV Stick are listed device paths, but the exact model, Fire OS version, player route, and current provider instructions still matter. Check the Firestick setup guide and confirm the route before relying on a particular device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo TV work on Android TV or Google TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android TV and Google TV can use compatible Android TV player routes when the app, account format, device, and remote are supported. Confirm the exact model and current Play Store or provider instructions rather than assuming every Android app works on every Google TV device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo IPTV on a Samsung or LG Smart TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Samsung and LG use separate Tizen and webOS ecosystems, so native support depends on the exact model, region, store listing, and current instructions. Do not transfer Fire TV or Android installation steps to either platform without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Roku or Apple TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Native Apollo-specific support for Roku and Apple TV is not verified on this site. Check the current Roku channel store or Apple App Store and ask support before treating either platform as a confirmed setup path."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo TV on phones, tablets, or computers?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android and iOS are listed device categories, but the exact app, operating-system version, account method, and screen controls require confirmation. Windows and macOS support is not verified here, so ask support before subscribing specifically for computer use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I prepare before installing a player?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Identify the exact device and operating system, connect it to a stable network, check the official app store or approved app route, and review the plan and device tier you want. This prevents an app or instruction for one platform from being applied to another."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which application should I use for Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the player or application route confirmed for your exact device, operating system, and account. There is no single universal app claimed here for Fire TV, Android TV, Smart TV, Roku, Apple TV, phones, and computers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does Apollo TV activation work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Activation starts when you select a plan and use the existing pre-filled WhatsApp subscription flow. The support team explains the next account and configuration steps; this site does not promise a fixed activation time or a particular credential-delivery method."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I do if the installation instructions do not match my device?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Stop before installing unverified software, record the device model and operating-system version, and contact support through the official Contact page or subscription flow. Platform security should not be bypassed to force an unsupported installation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I test the setup after activation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Open the confirmed player, enter the account information exactly as provided, and test playback on the intended device and network. Check one stream first, then note the app, device, connection type, and error pattern if something fails."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why does IPTV keep buffering?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Buffering can come from weak or congested Wi-Fi, router load, device heat, app state, account issues, source conditions, or insufficient usable capacity for the selected stream. Change one variable at a time so you can identify the likely cause instead of reinstalling everything at once."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What internet speed is needed for IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There is no single speed that guarantees every IPTV stream. Stable usable capacity, headroom for other household traffic, Wi-Fi quality, device capability, and the source bitrate all matter; test the connection where the screen is located, not only beside the router."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is Ethernet better than Wi-Fi for streaming?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ethernet can reduce wireless interference and make the connection between the router and device more predictable. Good Wi-Fi can also work, but compare both paths at the same time and location before concluding that the internet service or the player is at fault."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need for HD or 4K playback?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "HD and 4K playback require a capable source, player, device, display, HDMI path where applicable, and stable network with enough headroom. A 4K television does not turn every stream into 4K, and stable HD is preferable to interrupted higher resolution."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I check when playback stops or an app will not sign in?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Check the account details, device date and time, app state, network path, available storage, software updates, and whether the problem affects one stream or all streams. Record the exact error and contact support if the issue remains after a controlled restart and network check."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I contact Apollo IPTV support?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the Contact page or the existing WhatsApp subscription flow for account, plan, compatibility, setup, and troubleshooting questions. Availability does not guarantee an immediate response; use links from this website and avoid sharing credentials through an unverified contact channel."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about renewing my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support through WhatsApp and confirm your preferred subscription duration and device option. Customers choose whether to renew, requests are handled manually, and the website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I change the devices associated with my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask support before moving an account to different hardware or changing a device tier. The site lists 1- to 4-device options, but it does not promise a transfer, upgrade, downgrade, or simultaneous-use result without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How should I protect my account?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the official support route, keep account details private, avoid reusing credentials, and do not share login information in public posts or with an unverified installer. Sign out on hardware you no longer control and contact support if you suspect unauthorized access."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about billing, refunds, or a policy that is not listed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support and request the current policy before making a purchase or change. If a specific refund, cancellation, billing, or account outcome is not stated on the applicable policy page, it should be treated as unconfirmed rather than assumed."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "images": 0,
+      "brokenImageSrcs": [],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    },
+    {
+      "width": 1920,
+      "h1": 1,
+      "h2": 10,
+      "h3": 8,
+      "categories": 6,
+      "faqCount": 31,
+      "faqAnswers": 31,
+      "uniqueQuestions": 31,
+      "answersInHtml": 31,
+      "words": 692,
+      "apolloIptv": 11,
+      "apolloTv": 8,
+      "homepageBrand": [
+        "",
+        "Home",
+        "Apollo IPTV",
+        "Apollo TV",
+        ""
+      ],
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "name": "Apollo IPTV FAQ & Apollo TV Help Center | USA",
+              "description": "Find answers to common Apollo IPTV and Apollo TV questions about subscriptions, compatible devices, setup, streaming quality, and support.",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "FAQ",
+                  "item": "/faq"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo IPTV is the search-facing name used on this site for the Apollo Group TV streaming subscription service. It describes an internet-delivered television setup that uses an account, compatible software, a supported device, and an internet connection rather than a traditional broadcast box."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is Apollo TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Apollo TV is another name customers may use when looking for the Apollo Group TV service presented here. It is a service name used on this site, not a claim of affiliation with an unrelated Apollo business, manufacturer, broadcaster, or platform owner."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does IPTV work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV delivers video using Internet Protocol networks. A compatible player requests an authorized stream, the device decodes it, and the television or screen displays it; quality depends on the source, account, app, hardware, display, and network working together."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between an IPTV service and an IPTV player app?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An IPTV service provides the account or authorized stream access, while a player app is software that organizes and plays a playlist or account. A player does not automatically include channels, create content rights, or prove that a service works on every platform."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is IPTV legal in the United States?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "IPTV is a delivery technology and can be legal when the service distributes content with the necessary authorization. Legality depends on the provider, the content rights, and how the streams are distributed, so customers should review the service terms and request clarification before subscribing."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What subscription durations are available?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The available terms are 1, 3, 6, and 12 months. Each plan card shows the total for the selected term and device tier in USD, rather than presenting a separate monthly installment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much does Apollo IPTV cost?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Approved totals range from $23 for 1 month and 1 device to $342 for 12 months and 4 devices. The complete pricing table is $23/$37/$47/$67 for 1 device, $39/$63/$80/$114 for 2 devices, $78/$126/$160/$228 for 3 devices, and $117/$189/$240/$342 for 4 devices across 1, 3, 6, and 12 months."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do the 1-, 2-, 3-, and 4-device tiers mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The tiers identify the number of devices included in the selected subscription option. They should not be treated as an automatic promise about simultaneous streams, app behavior, or every possible household arrangement; ask support about your intended use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I choose the right subscription plan?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose the exact term you want and start with the number of supported devices you actually plan to use. Check compatibility on the Devices page and compare the approved USD totals on the Subscription page before opening the existing subscription flow."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Who should I contact with subscription questions?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the existing subscription flow or the Contact page for questions about a plan, account, device tier, renewal, billing, or setup. Ask for clarification before sending information through a channel that is not linked from this website."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does my subscription renew automatically?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Your Apollo IPTV subscription does not renew automatically. To renew your plan, contact us through WhatsApp and confirm your preferred subscription duration and device option. The website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Amazon Firestick or Fire TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Fire TV and Fire TV Stick are listed device paths, but the exact model, Fire OS version, player route, and current provider instructions still matter. Check the Firestick setup guide and confirm the route before relying on a particular device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo TV work on Android TV or Google TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android TV and Google TV can use compatible Android TV player routes when the app, account format, device, and remote are supported. Confirm the exact model and current Play Store or provider instructions rather than assuming every Android app works on every Google TV device."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo IPTV on a Samsung or LG Smart TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Samsung and LG use separate Tizen and webOS ecosystems, so native support depends on the exact model, region, store listing, and current instructions. Do not transfer Fire TV or Android installation steps to either platform without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does Apollo IPTV work on Roku or Apple TV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Native Apollo-specific support for Roku and Apple TV is not verified on this site. Check the current Roku channel store or Apple App Store and ask support before treating either platform as a confirmed setup path."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use Apollo TV on phones, tablets, or computers?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Android and iOS are listed device categories, but the exact app, operating-system version, account method, and screen controls require confirmation. Windows and macOS support is not verified here, so ask support before subscribing specifically for computer use."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I prepare before installing a player?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Identify the exact device and operating system, connect it to a stable network, check the official app store or approved app route, and review the plan and device tier you want. This prevents an app or instruction for one platform from being applied to another."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which application should I use for Apollo IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the player or application route confirmed for your exact device, operating system, and account. There is no single universal app claimed here for Fire TV, Android TV, Smart TV, Roku, Apple TV, phones, and computers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does Apollo TV activation work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Activation starts when you select a plan and use the existing pre-filled WhatsApp subscription flow. The support team explains the next account and configuration steps; this site does not promise a fixed activation time or a particular credential-delivery method."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I do if the installation instructions do not match my device?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Stop before installing unverified software, record the device model and operating-system version, and contact support through the official Contact page or subscription flow. Platform security should not be bypassed to force an unsupported installation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I test the setup after activation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Open the confirmed player, enter the account information exactly as provided, and test playback on the intended device and network. Check one stream first, then note the app, device, connection type, and error pattern if something fails."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why does IPTV keep buffering?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Buffering can come from weak or congested Wi-Fi, router load, device heat, app state, account issues, source conditions, or insufficient usable capacity for the selected stream. Change one variable at a time so you can identify the likely cause instead of reinstalling everything at once."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What internet speed is needed for IPTV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There is no single speed that guarantees every IPTV stream. Stable usable capacity, headroom for other household traffic, Wi-Fi quality, device capability, and the source bitrate all matter; test the connection where the screen is located, not only beside the router."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is Ethernet better than Wi-Fi for streaming?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ethernet can reduce wireless interference and make the connection between the router and device more predictable. Good Wi-Fi can also work, but compare both paths at the same time and location before concluding that the internet service or the player is at fault."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need for HD or 4K playback?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "HD and 4K playback require a capable source, player, device, display, HDMI path where applicable, and stable network with enough headroom. A 4K television does not turn every stream into 4K, and stable HD is preferable to interrupted higher resolution."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I check when playback stops or an app will not sign in?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Check the account details, device date and time, app state, network path, available storage, software updates, and whether the problem affects one stream or all streams. Record the exact error and contact support if the issue remains after a controlled restart and network check."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I contact Apollo IPTV support?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Customer support is available 24 hours a day, 7 days a week through WhatsApp. Use the Contact page or the existing WhatsApp subscription flow for account, plan, compatibility, setup, and troubleshooting questions. Availability does not guarantee an immediate response; use links from this website and avoid sharing credentials through an unverified contact channel."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about renewing my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support through WhatsApp and confirm your preferred subscription duration and device option. Customers choose whether to renew, requests are handled manually, and the website does not automatically charge customers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I change the devices associated with my subscription?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask support before moving an account to different hardware or changing a device tier. The site lists 1- to 4-device options, but it does not promise a transfer, upgrade, downgrade, or simultaneous-use result without confirmation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How should I protect my account?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the official support route, keep account details private, avoid reusing credentials, and do not share login information in public posts or with an unverified installer. Sign out on hardware you no longer control and contact support if you suspect unauthorized access."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I ask about billing, refunds, or a policy that is not listed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Contact support and request the current policy before making a purchase or change. If a specific refund, cancellation, billing, or account outcome is not stated on the applicable policy page, it should be treated as unconfirmed rather than assumed."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "images": 0,
+      "brokenImageSrcs": [],
+      "statuses": [
+        [
+          "/",
+          200
+        ],
+        [
+          "/subscription",
+          200
+        ],
+        [
+          "/devices",
+          200
+        ],
+        [
+          "/how-it-works",
+          200
+        ],
+        [
+          "/faq",
+          200
+        ],
+        [
+          "/blog",
+          200
+        ],
+        [
+          "/about",
+          200
+        ],
+        [
+          "/contact",
+          200
+        ],
+        [
+          "/blog/best-iptv-players-firestick",
+          200
+        ],
+        [
+          "/blog/how-to-set-up-iptv-firestick-usa",
+          200
+        ],
+        [
+          "/blog/tivimate-vs-iptv-smarters-pro",
+          200
+        ],
+        [
+          "/blog/how-to-fix-iptv-buffering",
+          200
+        ],
+        [
+          "/blog/iptv-smart-tv-usa",
+          200
+        ],
+        [
+          "/blog/4k-iptv-streaming-usa",
+          200
+        ],
+        [
+          "/privacy-policy",
+          200
+        ],
+        [
+          "/terms",
+          200
+        ],
+        [
+          "/refund-policy",
+          200
+        ]
+      ]
+    }
+  ],
+  "interactions": {
+    "focusedBefore": true,
+    "expanded": "true",
+    "answerVisible": true
+  }
+}

@@ -1,0 +1,5 @@
+# Apollo US Blog Originality Audit
+
+Method: fetched all ten rendered article pages, isolated `.blog-body` paragraphs before the FAQ section, removed markup and the UI-only `Quick answer` paragraph, then compared exact normalized paragraph strings and 5-word shingles. Result: 277 substantive paragraphs, 0 exact duplicates, and 0 near-duplicate pairs at the configured 0.80 threshold. A separate FAQ-answer comparison found no repeated answers. A repeated-pattern audit was also run after the editorial correction; it no longer found the former long boilerplate sequence that appeared across 300 paragraphs.
+
+The implementation was rewritten independently from the former UK registry; no legacy post objects are imported. Distinctive-sentence searches were sampled against Bing result pages for all ten primary queries, with official NFL, NBA, CFP, Amazon, Nielsen, platform, and help pages checked where relevant. Generic IPTV queries returned noisy or unrelated results, so this is not proof of universal public-web uniqueness. The event facts were independently checked against NFL, NBA, and CFP primary pages.
